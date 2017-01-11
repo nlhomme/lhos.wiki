@@ -1,5 +1,3 @@
-# How to build?
-
 Note: those instruction are made for advanced users. If your not and if I have the time, I will push a single ISO compatible with both i686 AND x86_64...
 
 Your computer must run Arch Linux. if it dosen't (Ubuntu, Windows, macOS), the best solution I can provide is to follow the instructions [using a ArchLinux Docker image](https://github.com/logankoester/docker-archlinux)
