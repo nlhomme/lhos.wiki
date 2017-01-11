@@ -1,4 +1,4 @@
-******Welcome to the lhos wiki!******
+******Welcome to the lhOS wiki!******
 
 Why did I do this?
 I love Arch Linux. Very stable and fast, you always get the most recent packageson your system.
@@ -10,7 +10,8 @@ With Arch, it's belong to the past? You want to install a package (chromium for 
 
     pacman -S chromium
 
-You want to install a non-free package, or something not in Arch's repo? Use the magic tool "yaourt" to get (almost) everything you want!
+You want to install a non-free package, or something not in Arch's repo? Use the magic tool "yaourt" to install [almost everything you want!](https://aur.archlinux.org/packages/)
 
     yaourt -S google-chrome minecraft filebot
 
+With Arch Linux, you have to install everything, from the kernel to the user interface. It's difficult at the beginning
