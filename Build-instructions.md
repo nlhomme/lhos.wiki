@@ -16,7 +16,9 @@ Before anything, open a terminal as root. If you're not, start typing every comm
 
 ## 3. If the script asks you for a selection and you don't feel confident, leave the default choice then press "Enter"
 
+
 ## 4. Once the build is done, the iso is available in the "out" folder
+
 
 ## 5. Burn your brand new ISO on a DVD or flash a USB stick using dd or [Rufus](https://rufus.akeo.ie/) on Windows
 
