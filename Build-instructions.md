@@ -35,8 +35,10 @@ Before anything, open a terminal as root. If you're not, start typing every comm
         run_once make_customize_airootfs
     done
 
-To build only for x86_64 bits, comment the last two paragraphs by adding a "#" at the begining of each line
+To build only for x86_64 bits, comment the last two paragraphs by adding a "#" at the begining of each line.
+
 To build onyly for i686, comment the first two paragraphs.
+
 Save and quit.
 
 ## 3. Run the script "build.sh" by tying the command below. If the script asks you for a selection and you don't feel confident, leave the default choice then press "Enter"
